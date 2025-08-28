@@ -1,0 +1,5 @@
+<h1>Welcome to Your New Routify 3 Project!</h1>
+
+<a href="/page-1">Page 1 </a>
+
+<a href="/page-2">Page 2 </a>
